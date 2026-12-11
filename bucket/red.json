@@ -1,13 +1,13 @@
 {
-    "version": "09dec26",
+    "version": "10dec26",
     "description": "Programming language inspired by Rebol.",
     "homepage": "https://www.red-lang.org",
     "license": {
         "identifier": "BSD-3-Clause,BSL-1.0",
         "url": "https://github.com/red/red#license"
     },
-    "url": "https://static.red-lang.org/dl/auto/win/red-09dec26-e453afa4c.exe#/red.exe",
-    "hash": "d88b80fca292d12b97012931a8439600014d76ceb4092d161a65e860aba1fecc",
+    "url": "https://static.red-lang.org/dl/auto/win/red-10dec26-397e258ea.exe#/red.exe",
+    "hash": "b358b68e6db03e137e942c2cdff54039dfa9d36665244d3a6cf0902064ed552d",
     "bin": "red.exe",
     "checkver": {
         "url": "https://static.red-lang.org/dl/auto/win/history.html",
