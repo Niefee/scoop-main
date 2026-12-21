@@ -1,16 +1,16 @@
 {
-    "version": "1.11.18",
+    "version": "1.11.19",
     "description": "Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Bitbucket, and more",
     "homepage": "https://github.com/gabrie30/ghorg",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Windows_x86_64.tar.gz",
-            "hash": "1f6317cce4a7377a8799fb60ef8867714263770b46c6496ea3407f39afa6180c"
+            "url": "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Windows_x86_64.tar.gz",
+            "hash": "a855770a4f3fe9e3abf4de6d48f7ec87f6c940ce754ed15f472d4ed3d55ba28d"
         },
         "32bit": {
-            "url": "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Windows_i386.tar.gz",
-            "hash": "c4189adf2d948ebb95cbd45fa263ec9297508d9ef07c8638dad13d90fc47c913"
+            "url": "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Windows_i386.tar.gz",
+            "hash": "2a368edfe5b418de98291222efadfb75c3d5847b2471af7df50e50d7a8d39629"
         }
     },
     "bin": "ghorg.exe",
