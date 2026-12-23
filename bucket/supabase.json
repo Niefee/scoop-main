@@ -1,12 +1,12 @@
 {
-    "version": "3.7.0",
+    "version": "3.8.0",
     "description": "An open-source Firebase alternative.",
     "homepage": "https://supabase.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/supabase/cli/releases/download/v3.7.0/supabase_windows_amd64.tar.gz",
-            "hash": "9c427590d1abc30b297cf87dd5851b5ae96902d817e5182e28db5039b2db6506"
+            "url": "https://github.com/supabase/cli/releases/download/v3.8.0/supabase_windows_amd64.tar.gz",
+            "hash": "cdddbc58030d2d87cc1efca3d8c3080588d465efeaa7ea282aed70a4631e2b61"
         }
     },
     "bin": "supabase.exe",
