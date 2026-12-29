@@ -1,10 +1,10 @@
 {
-    "version": "4.9.0",
+    "version": "5.0.5",
     "description": "A build automation tool, now with less XML.",
     "homepage": "https://github.com/psake/psake",
     "license": "MIT",
-    "url": "https://nuget.org/api/v2/package/psake/4.9.0#/dl.7z",
-    "hash": "b2e0b4abf252de17bdec2c4af1c1a412d7b787c67e758304557ec9057d9f6ff2",
+    "url": "https://nuget.org/api/v2/package/psake/5.0.5#/dl.7z",
+    "hash": "9b2c420dfc9d797c8923e6c7cebd52b1dc34519e76a5dd9d5b9b180f9db2ec9b",
     "bin": "psake.ps1",
     "extract_dir": "tools\\psake",
     "checkver": "github",
