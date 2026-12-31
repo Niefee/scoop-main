@@ -1,16 +1,16 @@
 {
-    "version": "2.69.0",
+    "version": "2.70.0",
     "description": "Manage BareMetal Servers from Command Line (as easily as with Docker).",
     "homepage": "https://github.com/scaleway/scaleway-cli",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_amd64.exe#/scw.exe",
-            "hash": "03140b696ad55a8b0137706ebeb1d58d5468acfe8f3d322fb9220765a4129114"
+            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_windows_amd64.exe#/scw.exe",
+            "hash": "093d19a25e4bcca7287a7fce2167a91a4fff58d3ba7d2b14ac670d45c4749c15"
         },
         "32bit": {
-            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.69.0/scaleway-cli_2.69.0_windows_386.exe#/scw.exe",
-            "hash": "0eba618e0e0736ca733e7bb3b00225632d5aa3a2fd70fb94ca9e40617aa7ffc1"
+            "url": "https://github.com/scaleway/scaleway-cli/releases/download/v2.70.0/scaleway-cli_2.70.0_windows_386.exe#/scw.exe",
+            "hash": "a6abb58da0a52d62717ba244ec1697a3afe0bb65a578661c14e17a4c86db6165"
         }
     },
     "bin": "scw.exe",
